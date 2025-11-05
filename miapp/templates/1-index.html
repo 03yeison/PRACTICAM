@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Motos Increíbles</title>
+  <style>
+    /* Estilos generales */
+    body {
+      margin: 0;
+      font-family: 'Arial', sans-serif;
+      background-color: #f4f4f4;
+      color: #333;
+    }
+
+    header {
+      background-color: #111;
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+    }
+
+    nav {
+      background-color: #222;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 10px 0;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #ff4500;
+    }
+
+    .contenedor {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 20px;
+    }
+
+    .motos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .moto {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.3s;
+    }
+
+    .moto:hover {
+      transform: scale(1.03);
+    }
+
+    .moto img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .moto h3 {
+      margin: 10px;
+      font-size: 20px;
+      color: #ff4500;
+    }
+
+    .moto p {
+      margin: 10px;
+      font-size: 14px;
+      color: #555;
+    }
+
+    footer {
+      background-color: #111;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+
+    .mas{
+        display: block;
+        width: 200px;
+        margin: 20px auto;
+        padding: 10px 0;
+        text-align: center;
+        background-color: #ff4500;
+        color: white;
+        font-weight: bold;
+        text-decoration: none;
+        border-radius: 5px;
+        transition: background-color 0.3s;
+    }
+
+    .mas:hover {
+        background-color: #e03e00;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Motos Increíbles</h1>
+    <p>Descubre los modelos más potentes y elegantes del mundo sobre dos ruedas</p>
+  </header>
+
+  <nav>
+    <a href="#">Inicio</a>
+    <a href="#">Modelos</a>
+    <a href="#">Noticias</a>
+    <a href="#">Contacto</a>
+  </nav>
+
+  <div class="contenedor">
+    <h2>Modelos Destacados</h2>
+    <div class="motos">
+      <div class="moto">
+        <img src="https://www.yamahamotos.cl/wp-content/uploads/2022/07/r1_negra.jpg" alt="Moto deportiva">
+        <h3>Yamaha YZF-R1</h3>
+        <p>Una superbike japonesa que combina velocidad, potencia y tecnología de punta.</p>
+      </div>
+      <div class="moto">
+        <img src="data:image/jpeg;base64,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" alt="Moto de lujo">
+        <h3>Harley-Davidson Street Glide</h3>
+        <p>Clásica americana con diseño imponente y comodidad para largos recorridos.</p>
+      </div>
+      <div class="moto">
+        <img src="https://images.ctfassets.net/8zlbnewncp6f/4PrsqMvvq0VKuPAszEMai4/548e2cc0759348fbe9c5ff3c8b6fc212/motocicleta-ktm-duke-1290-plano-general.jpg?w=320&h=320&fit=pad&fm=webp&q=95" alt="Moto deportiva">
+        <h3>KTM 1290 Super Duke R</h3>
+        <p>La “Bestia Naranja” que destaca por su potencia, agilidad y adrenalina pura.</p>
+      </div>
+    </div>
+  </div>
+
+  <a class="mas" href="{% url 'vistaSecundaria' %}">IR</a>
+  <hr>
+  
+  <a class="mas" href="{% url 'vistaSecundaria' %}">IR</a>
+
+  <footer>
+    <p>© 2025 Motos Increíbles</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anime Minimalista en Filas</title>
+<style>
+    body {
+        font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+        margin: 0;
+        background-color: #f9f9f9;
+        color: #333;
+    }
+
+    header {
+        text-align: center;
+        padding: 20px;
+        font-size: 2em;
+        font-weight: 600;
+        background-color: #fff;
+        border-bottom: 1px solid #ddd;
+    }
+
+    nav {
+        display: flex;
+        justify-content: center;
+        background-color: #fff;
+        border-bottom: 1px solid #ddd;
+    }
+
+    nav a {
+        text-decoration: none;
+        color: #333;
+        padding: 15px 20px;
+        font-weight: 500;
+    }
+
+    nav a:hover {
+        color: #ff6600;
+    }
+
+    .main {
+        max-width: 1000px;
+        margin: 30px auto;
+        padding: 0 20px;
+    }
+
+    .anime-row {
+        display: flex;
+        align-items: center;
+        margin-bottom: 40px;
+        gap: 20px;
+        flex-wrap: wrap;
+        background-color: #fff;
+        border-radius: 8px;
+        overflow: hidden;
+        border: 1px solid #eee;
+    }
+
+    .anime-row:nth-child(even) {
+        flex-direction: row-reverse;
+    }
+
+    .anime-row img {
+        width: 300px;
+        height: auto;
+        object-fit: cover;
+    }
+
+    .anime-info {
+        flex: 1;
+        padding: 20px;
+    }
+
+    .anime-info h3 {
+        font-size: 1.5em;
+        margin-bottom: 10px;
+    }
+
+    .anime-info p {
+        font-size: 1em;
+        color: #666;
+        line-height: 1.4;
+    }
+
+    footer {
+        text-align: center;
+        padding: 20px;
+        color: #999;
+        font-size: 0.85em;
+        border-top: 1px solid #ddd;
+        margin-top: 40px;
+    }
+
+    @media (max-width: 768px) {
+        .anime-row {
+            flex-direction: column !important;
+        }
+
+        .anime-row img {
+            width: 100%;
+        }
+
+        .anime-info {
+            padding: 15px;
+        }
+    }
+</style>
+</head>
+<body>
+
+<header>Anime Minimalista</header>
+
+<nav>
+    <a href="#">Inicio</a>
+    <a href="#">Series</a>
+    <a href="#">Películas</a>
+    <a href="#">Contacto</a>
+</nav>
+
+<div class="main">
+
+    <div class="anime-row">
+        <img src="https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRnhJxpxyxKCFrt2_eG6eG0rL3HXKIQuT7ns5lo_OZNPp06W6AU" alt="Anime 1">
+        <div class="anime-info">
+            <h3>Anime 1</h3>
+    <p>My Hero Academia (Boku no Hero Academia)
+Descripción: “Izuku Midoriya, un joven sin poderes en un mundo donde casi todos los tienen, sueña con convertirse en héroe. Acción, superpoderes y heroísmo en un entorno lleno de desafíos y amistad</p>
+        </div>
+    </div>
+
+    <div class="anime-row">
+        <img src="https://beam-images.warnermediacdn.com/BEAM_LWM_DELIVERABLES/ad939716-5b18-437d-a329-c22e4bf34d26/2203cc3929ba3c9acd8a5a29958c0eb20e4512dd.jpg?host=wbd-images.prod-vod.h264.io&partner=beamcom" alt="Anime 2">
+        <div class="anime-info">
+            <h3>Anime 2</h3>
+            <p>Título: La leyenda de Hei (2019)
+Descripción: “Después de que los humanos destruyen el bosque donde vive un espíritu‑gato llamado Hei, él emprende un viaje para encontrar un nuevo hogar y descubre amistades inesperadas y un mundo lleno de conflictos.”</p>
+    </div>
+
+    <div class="anime-row">
+        <img src="https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSgp6NPMAwIbEwaonXEH_mEkKyKQ7ZPH7Vi3SwVwtp1WlufIrv7" alt="Anime 3">
+        <div class="anime-info">
+            <h3>Anime 3</h3>
+            <p>Demon Slayer (Kimetsu no Yaiba)
+Descripción: “Tanjiro Kamado busca venganza tras la masacre de su familia por demonios y busca una cura para su hermana Nezuko, quien fue convertida en demonio. Una historia llena de acción, emociones y combates espectaculares.”</p>
+        </div>
+    </div>
+
+    <div class="anime-row">
+        <img src="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSAJ34vXBW9GbAAtB7aoY4YVYjQvFqh4zyPcE6xtBcQxNJQ4kVO" alt="Anime 4">
+        <div class="anime-info">
+            <h3>Anime 4</h3>
+            <p>“Ichigo Kurosaki obtiene poderes de Shinigami y se ve envuelto en el mundo de los espíritus. Acción, aventuras y combates espectaculares mientras protege a sus seres queridos y lucha contra hollows y enemigos poderosos.</p>
+        </div>
+    </div>
+
+</div>
+<a class="mas" href="{% url 'vistaPrincipal' %}">volver</a>
+
+
+
+<footer>
+    &copy; 2025 Anime Minimalista
+</footer>
+
+</body>
+</html>
+
